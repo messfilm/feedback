@@ -1,0 +1,11 @@
+{
+  "feedbackUrl": "mailto:messfilm@gmail.com",
+  "apps": [
+    { "id": "quiet-hour",    "name": "Quiet Hour",    "accent": "#EF9C2E", "feedbackUrl": null },
+    { "id": "round-running", "name": "Round Running", "accent": "#5E9E7A", "feedbackUrl": null },
+    { "id": "eraum",         "name": "Eraum",         "accent": "#E3BC84", "feedbackUrl": null },
+    { "id": "mess-film",     "name": "mess+film",     "accent": "#FF7A4D", "feedbackUrl": null },
+    { "id": "snore-pals",    "name": "Snore Pals",    "accent": "#8C95D6", "feedbackUrl": null },
+    { "id": "zombie-knight", "name": "Zombie Knight", "accent": "#9AA864", "feedbackUrl": null }
+  ]
+}

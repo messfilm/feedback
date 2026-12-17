@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko" data-title-ko="의견함 — messfilm" data-title-en="Feedback — messfilm">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f5f2eb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1011" media="(prefers-color-scheme: dark)">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>의견함 — messfilm</title>
+<meta name="description" content="messfilm 앱에 남겨 주신 의견과 답. Feedback on messfilm apps, with our replies.">
+<link rel="canonical" href="https://messfilm.github.io/feedback/">
+<link rel="stylesheet" href="assets/feedback.css">
+<script src="assets/feedback.js"></script>
+</head>
+<body>
+<a class="skip" href="#main"><span data-l="ko">본문으로</span><span data-l="en" lang="en">Skip to content</span></a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="./" lang="en">messfilm</a>
+    <a class="lang" href="?lang=en" data-lang-link="en" data-l="ko" lang="en" hreflang="en">English</a>
+    <a class="lang" href="?lang=ko" data-lang-link="ko" data-l="en" lang="ko" hreflang="ko">한국어</a>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <header class="page-head">
+    <p class="eyebrow" id="app-eyebrow" lang="en">messfilm apps</p>
+    <h1 class="page-title"><span data-l="ko">의견함</span><span data-l="en" lang="en">Feedback</span></h1>
+    <p class="lead" data-l="ko">앱에 남겨 주신 의견과 그에 대한 답을 모아 둡니다.</p>
+    <p class="lead" data-l="en" lang="en">What people told us about the apps, and what we said back.</p>
+  </header>
+
+  <nav class="tabs" aria-label="앱 · Apps">
+    <a href="./" data-app="">
+      <span data-l="ko">전체</span><span data-l="en" lang="en">All</span>
+    </a>
+    <a href="?app=quiet-hour" data-app="quiet-hour" lang="en">Quiet Hour</a>
+    <a href="?app=round-running" data-app="round-running" lang="en">Round Running</a>
+    <a href="?app=eraum" data-app="eraum" lang="en">Eraum</a>
+    <a href="?app=mess-film" data-app="mess-film" lang="en">mess+film</a>
+    <a href="?app=snore-pals" data-app="snore-pals" lang="en">Snore Pals</a>
+    <a href="?app=zombie-knight" data-app="zombie-knight" lang="en">Zombie Knight</a>
+  </nav>
+
+  <section class="send" aria-label="의견 남기기 · Send feedback">
+    <a class="button" id="send" href="mailto:messfilm@gmail.com?subject=%5Bmessfilm%5D%20%EC%9D%98%EA%B2%AC">
+      <span data-l="ko">의견 남기기</span><span data-l="en" lang="en">Send feedback</span>
+    </a>
+    <p class="note" data-l="ko">가입 없이 보낼 수 있어요. 보낸 의견은 이름과 메일 주소를 뺀 채 이 페이지에 공개될 수 있어요. 공개를 원하지 않으면 그렇게 적어 주세요.</p>
+    <p class="note" data-l="en" lang="en">No sign-up needed. Your feedback may be shown on this page, without your name or email address. If you’d rather keep it private, just say so.</p>
+  </section>
+
+  <section class="board" aria-labelledby="board-title">
+    <h2 class="board-title" id="board-title"><span data-l="ko">올라온 의견</span><span data-l="en" lang="en">Feedback so far</span></h2>
+    <ol class="posts" id="posts"></ol>
+    <p class="state" id="state-loading"><span data-l="ko">불러오는 중…</span><span data-l="en" lang="en">Loading…</span></p>
+    <p class="state" id="state-empty" hidden><span data-l="ko">아직 올라온 의견이 없어요. 첫 의견을 남겨 주세요.</span><span data-l="en" lang="en">No feedback here yet. Be the first to send some.</span></p>
+    <p class="state" id="state-error" hidden><span data-l="ko">의견을 불러오지 못했어요. 잠시 뒤 다시 열어 주세요.</span><span data-l="en" lang="en">Couldn’t load the feedback. Please try again in a moment.</span></p>
+    <noscript><p class="state"><span data-l="ko">의견 목록을 보려면 JavaScript를 켜 주세요.</span><span data-l="en" lang="en">Turn on JavaScript to see the feedback.</span></p></noscript>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p><span data-l="ko">messfilm · 빛을 담은 작은 도구들</span><span data-l="en" lang="en">messfilm · small tools, made of light</span></p>
+    <p lang="en">© 2026 messfilm</p>
+  </div>
+</footer>
+</body>
+</html>

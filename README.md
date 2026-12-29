@@ -78,7 +78,7 @@ messfilm 앱들의 공개 의견함. 주소: https://messfilm.github.io/feedback
 - `mailto:` 주소면 제목을 미리 채웁니다: `[Quiet Hour] 의견` / `[Quiet Hour] feedback` (전체 화면은 `[messfilm] …`). 주소에 이미 `subject=` 가 있으면 그대로 씁니다.
 - `https://` 주소(웹 폼)면 메일 대신 그 폼을 새 탭으로 엽니다. 주소 안의 `{app}`, `{lang}`, `{subject}` 는 그 값으로 바뀝니다. 예: `"https://example.com/form?app={app}&lang={lang}"`
 - `mailto:`, `http(s):` 가 아닌 주소는 쓰지 않고 다음 것으로 넘어갑니다.
-- `name` 은 화면에 보이는 앱 이름, `accent` 는 그 앱 화면의 강조색(`#RRGGBB`).
+- `name` 은 화면에 보이는 앱 이름, `nameKo` 는 한국어 화면에서 대신 보일 이름(선택, 없으면 `name`), `accent` 는 그 앱 화면의 강조색(`#RRGGBB`).
 - 앱을 더하려면 `apps` 에 한 줄 넣고, `index.html` 의 탭(`<nav class="tabs">`)과 `assets/feedback.js` 의 `FALLBACK` 에도 같은 앱을 넣습니다.
 
 ## 로컬에서 보기

@@ -62,7 +62,7 @@
       { id: "eraum", name: "Eraum" },
       { id: "mess-film", name: "mess+film" },
       { id: "snore-pals", name: "Snore Pals" },
-      { id: "zombie-knight", name: "Zombie Knight" }
+      { id: "zombie-knight", name: "Zombie Knight", nameKo: "좀비 기사" }
     ]
   };
 
@@ -89,6 +89,10 @@
   }
 
   function str(v) { return typeof v === "string" ? v.trim() : (typeof v === "number" ? String(v) : ""); }
+
+  // 화면에 보일 앱 이름. 한국어 화면이고 nameKo 가 있으면 그것, 아니면 name.
+  function appName(a) { return (lang === "ko" && str(a.nameKo)) || a.name; }
+  function appNameLang(a) { return lang === "ko" && str(a.nameKo) ? "ko" : "en"; }
 
   // 의견 보내기 주소. mailto: 면 제목을 붙이고, http(s) 폼이면 {app} {lang} {subject} 자리를 채운다.
   function feedbackHref(url, appId, subject) {
@@ -130,10 +134,10 @@
     // 제목·머리글
     var eyebrow = document.getElementById("app-eyebrow");
     if (eyebrow) {
-      eyebrow.textContent = app ? app.name : t.apps;
-      eyebrow.lang = app ? "en" : lang;
+      eyebrow.textContent = app ? appName(app) : t.apps;
+      eyebrow.lang = app ? appNameLang(app) : lang;
     }
-    document.title = app ? t.titleApp(app.name) : (root.getAttribute("data-title-" + lang) || document.title);
+    document.title = app ? t.titleApp(appName(app)) : (root.getAttribute("data-title-" + lang) || document.title);
 
     // 탭: 지금 앱 표시, 언어 강제값 유지
     var tabs = document.querySelectorAll(".tabs a[data-app]");
@@ -155,7 +159,7 @@
     }
 
     // 의견 남기기 버튼: 앱별 값 → 공통 값 → 기본 메일
-    var subject = app ? t.subject(app.name) : t.subjectAll;
+    var subject = app ? t.subject(appName(app)) : t.subjectAll;
     var href = (app && feedbackHref(app.feedbackUrl, appId, subject))
       || feedbackHref(config.feedbackUrl, appId, subject)
       || feedbackHref(FALLBACK.feedbackUrl, appId, subject);
@@ -194,8 +198,8 @@
       var a = ctx.byId[p.app];
       if (a && /^#[0-9a-f]{3,8}$/i.test(str(a.accent))) li.style.setProperty("--accent", a.accent);
       if (!ctx.appId) {
-        var name = el("span", "post-app", a ? a.name : str(p.app));
-        name.lang = "en";
+        var name = el("span", "post-app", a ? appName(a) : str(p.app));
+        name.lang = a ? appNameLang(a) : "en";
         meta.appendChild(name);
       }
       if (it.d) {
